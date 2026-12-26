@@ -20,4 +20,4 @@ Once the initial deployment is successful, the game is available at:
 
 https://aditya-karmalkar.github.io/Aditya-Karmalkar/
 
-The game source uses only HTML, CSS, JavaScript and the original Blender-rendered sprites. It does not require a build step.
+The game source uses only HTML, CSS, JavaScript and the original portfolio sprites. It does not require a build step.
