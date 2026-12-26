@@ -9,8 +9,8 @@ from PIL import Image, ImageDraw, ImageFont
 
 ROOT=Path(__file__).resolve().parents[1]
 W,H=1200,285
-BG="#0A1020"; MINT="#67F5CF"; WHITE="#F5F7FF"; TEXT="#A5B4CC"
-LEVELS=["#1A273C","#215950","#248E75","#3DC6A0","#67F5CF"]
+BG="#F2EFE6"; MINT="#25382F"; WHITE="#202C27"; TEXT="#657368"
+LEVELS=["#DADDD0","#ADBBA8","#829B7D","#536F55","#25382F"]
 
 def font(size,bold=False):
     try:
@@ -57,7 +57,7 @@ def render(calendar,output):
     frames=[]
     for frame in range(50):
         im=Image.new("RGB",(W,H),BG); d=ImageDraw.Draw(im)
-        d.rounded_rectangle((1,1,W-2,H-2),radius=22,outline="#26364F",width=2)
+        d.rounded_rectangle((1,1,W-2,H-2),radius=3,outline="#CFCDC0",width=2)
         d.text((40,24),"CONTRIBUTION SIGNAL",font=font(20,True),fill=MINT)
         d.text((40,55),f"{count:,} contributions in the GitHub calendar",font=font(22,True),fill=WHITE)
         d.text((1160,29),"GITHUB CONTRIBUTION CALENDAR",font=font(15),fill=TEXT,anchor="ra")
@@ -71,7 +71,7 @@ def render(calendar,output):
                 d.rounded_rectangle((x,y,x+13,y+13),radius=3,fill=LEVELS[level])
         scan = left-20+(width+40)*(frame/49)
         if left <= scan <= left+width:
-            d.line((scan,top-8,scan,top+127),fill="#D0FFF1",width=2)
+            d.line((scan,top-8,scan,top+127),fill="#B54F34",width=2)
         d.text((40,251),"Less",font=font(15),fill=TEXT)
         for j,col in enumerate(LEVELS):
             sx=91+19*j

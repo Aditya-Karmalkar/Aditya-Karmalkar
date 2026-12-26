@@ -1,73 +1,76 @@
-<p align="center">
-  <img src="assets/world/hero.gif" width="100%" alt="Welcome to Aditya Karmalkar's developer world. Patch, an original animated 3D robot, explores a futuristic product, AI and cloud station." />
-</p>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/studio/identity.png">
+  <img src="assets/studio/identity.gif" alt="Aditya Karmalkar — software engineer from Pune, India. Full-stack, applied AI and cloud. Animated original 3D character Patch." width="100%">
+</picture>
 
 <p align="center">
-  <a href="https://adityakarmalkar.netlify.app/">Portfolio</a> &nbsp;·&nbsp;
-  <a href="https://linkedin.com/in/aditya-karmalkar-242274262/">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="mailto:adityanv.karmalkar@gmail.com">Email</a> &nbsp;·&nbsp;
-  <a href="https://github.com/Aditya-Karmalkar?tab=repositories">Repositories</a>
+  <a href="https://adityakarmalkar.netlify.app/">Portfolio</a> &nbsp; / &nbsp;
+  <a href="https://www.linkedin.com/in/aditya-karmalkar-242274262/">LinkedIn</a> &nbsp; / &nbsp;
+  <a href="mailto:adityanv.karmalkar@gmail.com">Email</a> &nbsp; / &nbsp;
+  <a href="https://github.com/Aditya-Karmalkar?tab=repositories">All repositories</a>
 </p>
 
-I'm **Aditya Karmalkar**, a software engineer from Pune, India. I like building software that people can actually use — from the product experience and AI workflows to the systems that keep everything running.
+I'm a software engineer interested in the space between product design, applied intelligence and reliable infrastructure. I build across the stack, from the interface people see to the systems that keep things running.
 
-Meet **Patch**, my original 3D robot mascot and guide through this profile.
+**B.E. Information Technology, SPPU (2026)** · AWS Certified Cloud Practitioner · Open to engineering opportunities.
 
-<p align="center">
-  <img src="assets/world/projects.gif" width="100%" alt="Patch walks through an animated product world featuring Mithub, Becomes and CodeNest." />
-</p>
+## Selected work
 
-### Current build — [Mithub](https://github.com/Aditya-Karmalkar/Mithub)
+<a href="https://github.com/Aditya-Karmalkar/Mithub">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/studio/mithub.png">
+    <img src="assets/studio/mithub.gif" width="100%" alt="Mithub: an animated version-control diagram showing a branch, revision, review and merge, with Patch walking along the commit history.">
+  </picture>
+</a>
 
-Version control and collaboration for creative files, bringing branches, reviews and visual comparison to documents and media.
+**[Mithub](https://github.com/Aditya-Karmalkar/Mithub)** — A collaborative workspace that brings version history, branches and reviews to creative files and documents.
 
-**[Becomes](https://becomesweb.vercel.app/)** — Generative interfaces that adapt to each visitor's intent.  
-**CodeNest IDE** — A browser-based development environment with isolated Docker execution and WebSockets.  
-**IncidentIQ** — AI-assisted incident workflows with human approvals and audit trails.  
-**DataForge AI** — Turns website data into queryable REST APIs.  
-**[Mapify OS](https://github.com/Aditya-Karmalkar/MapifyOS)** — Open-source mapping platform and embeddable SDK.  
-**[RAKTDAAN](https://github.com/Aditya-Karmalkar/RAKTDAAN)** — Real-time blood donation and emergency matching.
+| Project | What it does |
+| :--- | :--- |
+| [Becomes](https://github.com/Aditya-Karmalkar/Becomes) · [Live](https://becomesweb.vercel.app/) | Generates interfaces that adapt to visitor intent. |
+| CodeNest IDE | Browser-based development with isolated Docker execution and WebSockets. |
+| [IncidentIQ](https://github.com/Aditya-Karmalkar/IncidentIQ) | AI-assisted incident response with human approval and audit trails. |
+| DataForge AI | Turns web data into queryable REST APIs. |
+| [Mapify OS](https://github.com/Aditya-Karmalkar/MapifyOS) | An open-source mapping platform and embeddable SDK. |
+| [RAKTDAAN](https://github.com/Aditya-Karmalkar/RAKTDAAN) | Real-time blood donation and emergency matching. |
 
-[Explore my repositories →](https://github.com/Aditya-Karmalkar?tab=repositories)
+## Engineering
 
-<p align="center">
-  <img src="assets/world/skills.gif" width="100%" alt="Patch explores three animated engineering stations: full-stack development, applied AI and cloud infrastructure." />
-</p>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/studio/engineering.png">
+  <img src="assets/studio/engineering.gif" width="100%" alt="Patch follows the build, test, deploy and observe engineering lifecycle.">
+</picture>
 
-**Build** — Python · TypeScript · JavaScript · React · Next.js · FastAPI · Node.js · Java · Flutter  
-**Think** — LLM integration · RAG · Agent workflows · Whisper · Ollama  
-**Ship** — AWS · Azure · Docker · Kubernetes · Jenkins · GitHub Actions · Terraform · Ansible · Linux  
-**Store & observe** — PostgreSQL · MongoDB · Redis · MySQL · Firebase · Prometheus · Grafana
+**Product & backend** — TypeScript, JavaScript, Python, Java, React, Next.js, FastAPI, Node.js, Spring Boot, Flutter
 
-<p align="center">
-  <img src="assets/world/impact.gif" width="100%" alt="Patch explores impact checkpoints: 40 percent faster CI/CD deployments, approximately 25 percent improved API responsiveness, and 50-plus weekly CodeNest users." />
-</p>
+**Applied AI** — LLM integrations, retrieval-augmented generation, agent workflows, Whisper, Ollama
 
-- **Software development internship:** worked on API performance and CI/CD for production software.
-- **B.E. Information Technology, SPPU (2026)** · AWS Certified Cloud Practitioner · AWS re/Start graduate.
-- Open to engineering opportunities and open-source collaboration.
+**Infrastructure** — AWS, Azure, Docker, Kubernetes, Terraform, Ansible, Jenkins, GitHub Actions, Linux
 
-<p align="center">
-  <img src="assets/world/quest.gif" width="100%" alt="Developer Quest arcade preview featuring Patch and three sectors: Interface Lab, Intelligence Core and Cloud Frontier." />
-</p>
+**Data & observability** — PostgreSQL, MySQL, MongoDB, Redis, Firebase, Prometheus, Grafana
 
-**Developer Quest** is an original mini-game and interactive portfolio: guide Patch through three sectors, collect data cores, avoid bug sentries, and unlock my projects.
+### Results from my work
 
-[View the game source and launch instructions →](https://github.com/Aditya-Karmalkar/Aditya-Karmalkar/tree/main/docs)
+- **40% faster deployments** through CI/CD improvements during my software development internship.
+- **~25% better API responsiveness** through root-cause analysis and performance fixes.
+- **50+ weekly users** for CodeNest IDE.
+
+## Developer Quest
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/studio/quest.png">
+  <img src="assets/studio/quest.gif" width="100%" alt="Developer Quest: Patch explores an isometric board and collects data cores in a three-sector mini-game.">
+</picture>
+
+A small original game built with JavaScript, Canvas and a custom 3D character. Explore three sectors, collect data cores, avoid sentries, and discover my projects.
+
+**[Game source & launch instructions](https://github.com/Aditya-Karmalkar/Aditya-Karmalkar/tree/main/docs)** · Keyboard and touch controls
 
 <!-- DEVELOPER QUEST PLAY LINK: activate after the GitHub Pages game is published. -->
 
-## Contribution signal
+## Activity
 
-<p align="center">
-  <img src="assets/contribution-signal.gif" width="100%" alt="Animated GitHub contribution calendar based on actual GitHub contribution data." />
-</p>
+<img src="assets/contribution-signal.gif" width="100%" alt="Animated GitHub contribution calendar, generated daily from actual GitHub contribution data.">
 
-<p align="center">
-  <a href="https://github.com/Aditya-Karmalkar">GitHub activity</a> &nbsp;·&nbsp;
-  <a href="https://github.com/users/Aditya-Karmalkar/achievements/pull-shark">Pull Shark</a> &nbsp;·&nbsp;
-  <a href="https://github.com/users/Aditya-Karmalkar/achievements/quickdraw">Quickdraw</a> &nbsp;·&nbsp;
-  <a href="https://github.com/users/Aditya-Karmalkar/achievements/yolo">YOLO</a>
-</p>
+[Pull Shark](https://github.com/users/Aditya-Karmalkar/achievements/pull-shark) · [Quickdraw](https://github.com/users/Aditya-Karmalkar/achievements/quickdraw) · [YOLO](https://github.com/users/Aditya-Karmalkar/achievements/yolo)
 
-<p align="center"><strong>Build with purpose. Keep shipping.</strong></p>
