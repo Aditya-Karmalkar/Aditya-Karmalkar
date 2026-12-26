@@ -66,7 +66,9 @@ I care about clear architecture, maintainable code, reproducible deployments and
 
 I build in public wherever possible and welcome issues, pull requests and honest feedback.
 
-<!-- OPTIONAL LIVE SIGNAL: see SETUP.md to activate the real GitHub activity visualization. -->
+<p align="center">
+  <img src="assets/contribution-signal.gif" width="100%" alt="Animated GitHub contribution calendar based on actual GitHub contribution data." />
+</p>
 
 <p align="center">
   <a href="https://github.com/Aditya-Karmalkar">GitHub activity</a>
