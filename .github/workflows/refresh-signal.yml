@@ -1,0 +1,46 @@
+name: Refresh contribution signal
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/refresh-signal.yml"
+      - "tools/render_signal.py"
+  schedule:
+    - cron: "23 3 * * *" # daily, UTC
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-signal
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install pillow==11.3.0
+      - name: Render activity from GitHub
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GITHUB_LOGIN: ${{ github.repository_owner }}
+        run: python tools/render_signal.py
+      - name: Commit only changed image
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/contribution-signal.gif README.md
+          if git diff --cached --quiet; then
+            echo "Activity image unchanged."
+          else
+            git commit -m "chore(profile): refresh contribution signal"
+            git push
+          fi
